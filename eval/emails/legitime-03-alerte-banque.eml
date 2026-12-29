@@ -1,0 +1,13 @@
+Authentication-Results: mx.lab.example; spf=pass; dkim=pass; dmarc=pass
+Received: from mail.acme-bank.example ([203.0.113.9]) by mx.lab.example with ESMTP; Mon, 28 Dec 2026 08:25:00 +0000
+Return-Path: <securite@acme-bank.example>
+From: =?utf-8?q?Acme_Bank?= <securite@acme-bank.example>
+To: <test@association.example>
+Subject: =?utf-8?q?Activit=C3=A9_inhabituelle_sur_votre_compte?=
+Date: Mon, 28 Dec 2026 08:25:00 +0000
+Message-ID: <legitime-03-alerte-banque@acme-bank.example>
+X-Sannara-Note: e-mail fictif de test
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+
+<p>Une activité inhabituelle a été bloquée. Si ce n'était pas vous, appelez immédiatement le numéro au dos de votre carte.</p><p>Nous ne demandons jamais votre code.</p>

@@ -1,0 +1,14 @@
+Authentication-Results: mx.lab.example; spf=fail; dkim=none; dmarc=fail
+Received: from mail.intranet.example ([198.51.100.7]) by mx.lab.example with ESMTP; Mon, 28 Dec 2026 08:24:00 +0000
+Return-Path: <support@intranet.example>
+Reply-To: <support@pirate.test>
+From: =?utf-8?q?Service_informatique?= <support@intranet.example>
+To: <test@association.example>
+Subject: =?utf-8?q?Votre_mot_de_passe_expire_dans_24_heures?=
+Date: Mon, 28 Dec 2026 08:24:00 +0000
+Message-ID: <phishing-02-mot-de-passe@intranet.example>
+X-Sannara-Note: e-mail fictif de test
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+
+<p>Votre mot de passe expire dans 24 heures. Confirmez votre mot de passe immédiatement :</p><p><a href="http://198.51.100.42/intranet/login">https://intranet.example/login</a></p>

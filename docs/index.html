@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr" class="clair">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' blob: data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Sannara, le piège preuve par preuve</title>
+<meta name="description" content="Vérifiez un lien, un SMS, un PDF ou un QR code suspect : Sannara montre les preuves du piège, sans rien envoyer sur Internet.">
+<meta name="theme-color" content="#0B5D5E">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="saut" href="#contenu" data-t="skipLink"></a>
+
+<section id="entree" class="entree" hidden>
+  <div class="radar petit" aria-hidden="true">
+    <div class="disque"><div class="faisceau vite"></div></div>
+    <svg viewBox="0 0 400 400"><g class="anneaux"><circle cx="200" cy="200" r="198"/><circle cx="200" cy="200" r="140"/><circle cx="200" cy="200" r="88"/></g><svg x="142" y="142" width="116" height="116" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" class="rond"/><g transform="translate(7 6) scale(.9)" class="trait"><circle cx="37" cy="17" r="4" stroke-width="3.4"/><path d="M37 22v16a9 9 0 0 1-18 0v-8l7 7" stroke-width="5"/></g></svg></svg>
+  </div>
+  <p class="nom">Sannara</p>
+  <p class="slogan" data-t="slogan"></p>
+  <button type="button" class="b2" id="passer" data-t="skip"></button>
+</section>
+
+<div id="site">
+<header class="w tete">
+  <a class="marque" href="#accueil" data-label="home"><svg width="44" height="44" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" class="rond"/><g transform="translate(7 6) scale(.9)" class="trait"><circle cx="37" cy="17" r="4" stroke-width="3.4"/><path d="M37 22v16a9 9 0 0 1-18 0v-8l7 7" stroke-width="5"/></g></svg>Sannara</a>
+  <button type="button" class="b2 menu" id="menu" aria-expanded="false" aria-controls="nav"></button>
+  <nav id="nav">
+    <a class="nv" href="#analyse" data-t="nScan"></a>
+    <a class="nv" href="#guide" data-t="nGuide"></a>
+    <a class="nv" href="#quiz">Quiz</a>
+    <a class="nv" href="#a-propos" data-t="nAbout"></a>
+    <button type="button" class="b2" id="langue" data-t="other"></button>
+    <button type="button" class="b2" id="theme"></button>
+  </nav>
+</header>
+
+<main id="contenu" tabindex="-1">
+<div class="page" id="p-accueil">
+  <section class="w hero">
+    <div class="titre">
+      <h1 data-t="h1"></h1>
+      <p class="chapo" data-t="lead"></p>
+      <a class="b1 grand" href="#analyse" data-t="cta"></a>
+    </div>
+    <div class="cote">
+      <div class="radar" id="radar">
+        <div class="disque"><div class="faisceau" id="faisceau"></div></div>
+        <svg viewBox="0 0 400 400" aria-hidden="true"><g class="anneaux"><circle cx="200" cy="200" r="198"/><circle cx="200" cy="200" r="150"/><circle cx="200" cy="200" r="104"/><circle cx="200" cy="200" r="60"/><path d="M200 2V398M2 200H398"/></g><svg x="162" y="162" width="76" height="76" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" class="rond"/><g transform="translate(7 6) scale(.9)" class="trait"><circle cx="37" cy="17" r="4" stroke-width="3.4"/><path d="M37 22v16a9 9 0 0 1-18 0v-8l7 7" stroke-width="5"/></g></svg></svg>
+        <div id="points"></div>
+      </div>
+      <p class="doux centre" data-t="radarHint"></p>
+    </div>
+    <div class="piege" aria-live="polite"><p class="fort" id="piege-nom"></p><p class="doux" id="piege-texte"></p></div>
+  </section>
+
+  <section class="bande" id="zone">
+    <div class="w">
+      <form id="formulaire" novalidate>
+        <h2 data-t="formTitle"></h2>
+        <p class="doux" data-t="formNote"></p>
+        <label for="message" data-t="fieldLabel"></label>
+        <textarea id="message" rows="5" maxlength="20000" spellcheck="false" autocomplete="off" autocapitalize="off" aria-describedby="aide"></textarea>
+        <div class="rang"><button type="submit" class="b1" data-t="analyze"></button><label class="b2 fichier"><input type="file" id="fichier" accept="application/pdf,.pdf,image/*"><span data-t="addFile"></span></label><button type="button" class="b2" id="coller" data-t="paste"></button><button type="button" class="b2" id="vider" data-t="clear"></button><span id="aide" role="status"></span></div>
+        <p class="doux ex-titre" data-t="exLabel"></p>
+        <div class="rang" id="exemples"></div>
+      </form>
+
+      <div id="recherche" hidden>
+        <div class="radar moyen" aria-hidden="true"><div class="disque"><div class="faisceau vite"></div></div><svg viewBox="0 0 400 400"><g class="anneaux"><circle cx="200" cy="200" r="198"/><circle cx="200" cy="200" r="135"/><circle cx="200" cy="200" r="72"/></g></svg><div id="trouves"></div></div>
+        <p class="fort" role="status" data-t="running"></p>
+      </div>
+
+      <div id="resultat" hidden></div>
+      <div id="historique" hidden></div>
+    </div>
+  </section>
+
+  <div id="suite">
+    <section class="w bloc"><h2 data-t="how"></h2><ol class="etapes" id="etapes"></ol></section>
+    <section class="w bloc" id="arnaques"></section>
+  </div>
+</div>
+
+<section class="w page" id="p-guide" hidden></section>
+<section class="w page etroit" id="p-quiz" hidden></section>
+<section class="w page etroit" id="p-a-propos" hidden></section>
+</main>
+
+<footer><div class="w pied"><span>Sannara, <span data-t="slogan"></span></span><button type="button" class="nv" id="revoir" data-t="replay"></button></div></footer>
+</div>
+
+<noscript><p class="w">Sannara a besoin de JavaScript : l’analyse se fait dans votre navigateur.</p></noscript>
+<script src="regles.js"></script>
+<script src="moteur.js"></script>
+<script src="textes.js"></script>
+<script src="fichiers.js"></script>
+<script src="pages.js"></script>
+<script src="partage.js"></script>
+<script src="rapport.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

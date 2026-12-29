@@ -1,0 +1,10 @@
+https://acrne-bank.example/login
+https://acme-bank.example.pirate.test/compte
+https://paypa1.test/connexion
+https://microsoft-support.test/verification
+http://198.51.100.42/login
+https://acme-bank.example@pirate.test/login
+https://acme-bank.example@acrne-bank.example/login
+https://bit.ly/exemple-sannara
+https://www.acme-bank.example/compte
+https://journal.example/actualites

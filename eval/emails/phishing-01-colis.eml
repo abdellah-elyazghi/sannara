@@ -1,0 +1,13 @@
+Authentication-Results: mx.lab.example; spf=fail; dkim=none; dmarc=fail
+Received: from mail.colis-rapide.example ([198.51.100.7]) by mx.lab.example with ESMTP; Mon, 28 Dec 2026 08:17:00 +0000
+Return-Path: <suivi@colis-rapide.example>
+From: =?utf-8?q?Colis_Rapide?= <suivi@colis-rapide.example>
+To: <test@association.example>
+Subject: =?utf-8?q?Dernier_rappel_=3A_votre_colis_est_en_attente?=
+Date: Mon, 28 Dec 2026 08:17:00 +0000
+Message-ID: <phishing-01-colis@colis-rapide.example>
+X-Sannara-Note: e-mail fictif de test
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+
+<p>Dernier rappel : des frais de 1,99 € sont à régler.</p><p>Munissez-vous de votre carte bancaire : <a href="https://bit.ly/exemple-sannara">Payer les frais</a></p>

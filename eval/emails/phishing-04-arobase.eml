@@ -1,0 +1,23 @@
+Authentication-Results: mx.lab.example; spf=fail; dkim=none; dmarc=fail
+Received: from mail.acme-bank-securite.example ([198.51.100.7]) by mx.lab.example with ESMTP; Mon, 28 Dec 2026 08:19:00 +0000
+Return-Path: <alerte@acme-bank-securite.example>
+From: =?utf-8?q?Acme_Bank?= <alerte@acme-bank-securite.example>
+To: <test@association.example>
+Subject: =?utf-8?q?Activit=C3=A9_inhabituelle_sur_votre_compte?=
+Date: Mon, 28 Dec 2026 08:19:00 +0000
+Message-ID: <phishing-04-arobase@acme-bank-securite.example>
+X-Sannara-Note: e-mail fictif de test
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="t"
+
+--t
+Content-Type: text/html; charset=utf-8
+
+<p>Activité inhabituelle détectée. Vérifiez votre identité sans délai.</p><p><a href="https://acme-bank.example@pirate.test/verif">https://acme-bank.example/verif</a></p>
+--t
+Content-Type: application/pdf; name="Formulaire.pdf"
+Content-Disposition: attachment; filename="Formulaire.pdf"
+Content-Transfer-Encoding: base64
+
+RmljaGllciBkZSB0ZXN0IGlub2ZmZW5zaWY=
+--t--

@@ -1,0 +1,65 @@
+/* Réglages propres à l'application. Le reste vient de commun/style.css, partagé avec le site. */
+.erreur{margin-top:16px;padding-top:14px;padding-bottom:14px;color:var(--c1);font-weight:700;font-size:20px}
+.depart{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px 64px;align-items:center;padding-top:36px;padding-bottom:72px}
+.depart h1{font-size:clamp(38px,4.6vw,58px);line-height:1.06;letter-spacing:-2px}
+.depart .chapo{margin:16px 0 0}
+.depart textarea{background:var(--card)}
+.depot-radar{display:block;max-width:460px;cursor:pointer}
+.depot-radar input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+.depot-radar:focus-within{outline:3px solid var(--ac);outline-offset:8px;border-radius:50%}
+.centre-radar{position:absolute;inset:18.5%;border-radius:50%;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center}
+.centre-radar b{font-size:21px;font-weight:800}
+.depot-radar.dessus .disque,.depot-radar.dessus .centre-radar{background:var(--hl)}
+.depot-radar .faisceau{display:block}
+.formats{max-width:440px;margin:18px auto 0}
+.resultat{min-height:70vh}
+.r-objet{margin-top:10px;overflow-wrap:anywhere}.r-objet b{font-size:21px}
+.r-bloc{margin-top:44px;border-top:1.5px solid var(--ln);padding-top:26px}
+.r-bloc h2{font-size:28px;letter-spacing:0;margin-bottom:6px}
+.qui{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:20px}
+.qui b{display:block}.qui .rep{font-size:24px;font-weight:800}
+.qui .oui{color:var(--c4)}.qui .non{color:var(--c1)}.qui .inconnu{color:var(--mu)}
+.age{display:flex;flex-wrap:wrap;gap:4px 24px;padding:12px 0;border-top:1px solid var(--ln)}.age:first-of-type{margin-top:16px}
+.age b{flex:1 1 220px;min-width:0;overflow-wrap:anywhere}.age span{flex:1.6 1 280px}
+.age.jeune span{color:var(--c1);font-weight:700}
+.releve{display:grid;grid-template-columns:110px minmax(0,1fr) auto;gap:14px;align-items:center;padding:8px 0;border-top:1px solid var(--ln)}
+.releve span{overflow-wrap:anywhere;white-space:pre-wrap}.releve .b2{min-height:40px;padding:4px 16px}
+.cadre ul{margin:6px 0 0;padding-left:22px}.cadre h3:not(:first-child){margin-top:28px}
+#p-historique h1{margin-bottom:12px}
+.h-outils{margin:22px 0 14px}
+.h-outils input{flex:1 1 260px;min-height:48px;padding:0 20px;border:1.5px solid var(--ln);border-radius:24px;background:var(--card);color:var(--tx);font:inherit}
+.bilan{display:flex;flex-wrap:wrap;gap:8px 32px;margin-top:6px}.bilan b{font-size:30px;font-weight:800;color:var(--n)}
+.vide{padding:60px 0;text-align:center}
+@media (max-width:860px){.depart{grid-template-columns:minmax(0,1fr)}.qui{grid-template-columns:minmax(0,1fr);gap:18px}}
+@media (max-width:560px){.releve{grid-template-columns:minmax(0,1fr) auto}.releve b{grid-column:1/-1}}
+
+
+nav .plein{background:var(--ac);color:var(--on);border-color:var(--ac)}
+.sous-cta{margin-top:14px}#reste{margin-top:14px}
+.entrer{max-width:620px}.entrer h1,#p-compte h1{margin-bottom:12px}.chapeau{font-size:20px}
+.formulaire{margin-top:22px;max-width:520px}
+.saisie{margin-bottom:20px}.saisie label{display:block;margin-bottom:6px;font-weight:700}.saisie p{margin-top:6px;font-size:16px}
+.saisie-ligne{position:relative}
+.champ{width:100%;min-height:54px;padding:0 18px;border:1.5px solid var(--ln);border-radius:16px;background:var(--card);color:var(--tx);font:inherit}
+.saisie-ligne:has(.voir) .champ{padding-right:112px}
+.voir{position:absolute;right:6px;top:5px;min-height:44px;padding:0 12px;border:0;background:transparent;color:var(--ac);font:inherit;font-weight:700}
+.case{display:flex;gap:12px;align-items:center;min-height:48px;margin-bottom:14px;cursor:pointer}.case input{width:24px;height:24px;margin:0;accent-color:var(--ac)}
+.c-note{color:var(--c1);font-weight:700}.c-note:not(:empty){margin-bottom:16px}.c-note .b2{margin-top:10px}
+.c-dit{color:var(--ac);font-weight:700;font-size:20px}.c-dit:focus{outline:0}
+.b1:disabled{opacity:.6;cursor:default}
+.danger{background:var(--c1);color:var(--bg)}
+#p-compte progress{display:block;width:100%;max-width:520px;height:14px;margin-top:12px;accent-color:var(--ac)}
+#p-compte .a-bloc{margin-top:40px}#p-compte .a-bloc>.b2{margin-top:16px}#p-compte .a-bloc>.actions{margin-top:16px}
+.c-etapes{padding-left:24px;margin-top:14px}.c-etapes li+li{margin-top:26px}
+.c-qr{display:block;width:210px;height:210px;margin:16px 0 10px;background:#fff;border-radius:12px}
+.c-cle{font-weight:700;letter-spacing:1px;overflow-wrap:anywhere}
+.c-codes{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:8px 20px;list-style:none;margin:16px 0 0;padding:0;font-weight:700}
+.formules{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:34px 0 22px;border-top:1.5px solid var(--ln)}
+.formule{display:flex;flex-direction:column;align-items:flex-start;gap:14px;padding:28px 28px 32px}
+.formule+.formule{border-left:1.5px solid var(--ln)}
+.formule.choisie{background:var(--bg2)}
+.formule h2{font-size:26px;letter-spacing:0}.prix b{font-size:64px;line-height:1;font-weight:800;letter-spacing:-2px}
+.formule>.b1,.formule>.b2,.formule>.fort{margin-top:auto}
+@media (max-width:860px){.formules{grid-template-columns:minmax(0,1fr)}.formule{padding:24px 4px}.formule.choisie{padding:24px 20px}.formule+.formule{border-left:0;border-top:1.5px solid var(--ln)}}
+.c-note.bien{color:var(--ac)}.cadre .b1{margin-top:16px}.pied a{white-space:nowrap}
+.chapeau+.b1{margin-top:22px}

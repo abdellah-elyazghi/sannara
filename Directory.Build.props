@@ -1,0 +1,19 @@
+<Project>
+
+  <PropertyGroup>
+    <!-- Active toutes les règles de sécurité de l'analyse de code de .NET. -->
+    <AnalysisModeSecurity>All</AnalysisModeSecurity>
+
+    <!-- Cherche les failles connues dans tous les composants, même ceux installés indirectement. -->
+    <NuGetAudit>true</NuGetAudit>
+    <NuGetAuditMode>all</NuGetAuditMode>
+    <NuGetAuditLevel>low</NuGetAuditLevel>
+  </PropertyGroup>
+
+  <!-- Mode strict de securite.cmd : une faille, ou un contrôle impossible, arrête tout. -->
+  <PropertyGroup Condition="'$(Securite)' == 'true'">
+    <CodeAnalysisTreatWarningsAsErrors>true</CodeAnalysisTreatWarningsAsErrors>
+    <WarningsAsErrors>$(WarningsAsErrors);NU1900;NU1901;NU1902;NU1903;NU1904;NU1905</WarningsAsErrors>
+  </PropertyGroup>
+
+</Project>

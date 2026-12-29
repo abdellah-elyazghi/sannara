@@ -1,0 +1,13 @@
+Authentication-Results: mx.lab.example; spf=softfail; dkim=fail; dmarc=none
+Received: from mail.acme-bamk.example ([198.51.100.7]) by mx.lab.example with ESMTP; Mon, 28 Dec 2026 08:19:00 +0000
+Return-Path: <support@acme-bamk.example>
+From: =?utf-8?q?Acme_Bank_Support?= <support@acme-bamk.example>
+To: <test@association.example>
+Subject: =?utf-8?q?Your_account_has_been_limited?=
+Date: Mon, 28 Dec 2026 08:19:00 +0000
+Message-ID: <phishing-05-anglais@acme-bamk.example>
+X-Sannara-Note: e-mail fictif de test
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+
+<p>Unusual activity was found. Please verify your account within 24 hours or it will be closed.</p><p><a href="https://acme-bamk.example/verify">Verify now</a></p>

@@ -1,0 +1,13 @@
+Authentication-Results: mx.lab.example; spf=pass; dkim=pass; dmarc=pass
+Received: from mail.avis-clients.example ([198.51.100.7]) by mx.lab.example with ESMTP; Mon, 28 Dec 2026 08:29:00 +0000
+Return-Path: <info@avis-clients.example>
+From: =?utf-8?q?Acme_Bank?= <info@avis-clients.example>
+To: <test@association.example>
+Subject: =?utf-8?q?Mise_=C3=A0_jour_de_votre_dossier?=
+Date: Mon, 28 Dec 2026 08:29:00 +0000
+Message-ID: <phishing-03-lettre-cyrillique@avis-clients.example>
+X-Sannara-Note: e-mail fictif de test
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+
+<p>Bonjour, votre dossier est à compléter.</p><p><a href="https://xn--cme-bank-06g.example/dossier">Ouvrir mon dossier</a></p>

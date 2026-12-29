@@ -1,0 +1,13 @@
+Authentication-Results: mx.lab.example; spf=pass; dkim=pass; dmarc=pass
+Received: from mail.boutique-verte.example ([203.0.113.8]) by mx.lab.example with ESMTP; Mon, 28 Dec 2026 08:28:00 +0000
+Return-Path: <compte@boutique-verte.example>
+From: =?utf-8?q?Boutique_Verte?= <compte@boutique-verte.example>
+To: <test@association.example>
+Subject: =?utf-8?q?R=C3=A9initialisation_de_votre_mot_de_passe?=
+Date: Mon, 28 Dec 2026 08:28:00 +0000
+Message-ID: <legitime-01-reinitialisation@boutique-verte.example>
+X-Sannara-Note: e-mail fictif de test
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+
+<p>Vous avez demandé un nouveau mot de passe. Ce lien expire dans 24 heures.</p><p><a href="https://www.boutique-verte.example/reset">Choisir un mot de passe</a></p>
